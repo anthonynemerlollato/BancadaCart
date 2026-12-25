@@ -1,0 +1,6 @@
+{
+  "name": "BancadaCart",
+  "description": "Planejador técnico multimodal de bancada eletrônica com pinagem, código, lista de materiais e agente autônomo de carrinho via Acessibilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

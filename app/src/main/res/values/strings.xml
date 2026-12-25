@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">BancadaCart</string>
+    <string name="app_subtitle">Bancada Eletrônica &amp; Agente de Carrinho</string>
+    <string name="accessibility_service_label">BancadaCart — Agente de Carrinho</string>
+    <string name="accessibility_service_description">Lê a tela de marketplaces suportados para pesquisar e adicionar componentes eletrônicos ao carrinho automaticamente. Nunca clica em botões de pagamento ou finalização de compra.</string>
+
+    <string name="status_agent_enabled">Agente de Acessibilidade Ativo</string>
+    <string name="status_agent_disabled">Agente de Acessibilidade Desativado</string>
+    <string name="status_agent_enabled_desc">Pronto para montar carrinhos nos marketplaces com trava rígida contra checkout.</string>
+    <string name="status_agent_disabled_desc">Ative o serviço BancadaCart nas configurações de Acessibilidade para habilitar a montagem autônoma.</string>
+    <string name="action_enable_accessibility">Ativar Acessibilidade</string>
+    <string name="action_settings">Configurações da Chave API</string>
+    <string name="action_history">Histórico Offline</string>
+
+    <string name="input_project_label">Descreva seu projeto de eletrônica</string>
+    <string name="input_project_placeholder">Ex.: Monitor de temperatura e umidade com ESP32-C3, sensor BME280, display OLED 0.96 I2C e alimentação por bateria 18650 com conversor buck...</string>
+    <string name="input_owned_label">Peças que eu já tenho (opcional)</string>
+    <string name="input_owned_placeholder">Ex.: Protoboard 830 pontos, jumpers macho-macho, fonte 5V USB-C</string>
+    <string name="action_voice_input">Ditar projeto por voz</string>
+    <string name="action_voice_listening">Ouvindo em pt-BR…</string>
+    <string name="action_camera">Câmera</string>
+    <string name="action_gallery">Galeria</string>
+    <string name="action_remove_image">Remover imagem anexada</string>
+    <string name="label_marketplace">Marketplace de destino</string>
+    <string name="action_generate_plan">Gerar Plano Técnico</string>
+    <string name="action_generating_plan">Planejando circuito e lista…</string>
+
+    <string name="tab_guide_pinout">Guia e Pinagem</string>
+    <string name="tab_materials_cart">Materiais e Carrinho</string>
+    <string name="tab_video_studio">Vídeo Bancada</string>
+
+    <string name="section_safety_alerts">Alertas Críticos de Segurança</string>
+    <string name="section_executive_summary">Resumo Executivo</string>
+    <string name="section_pinout_table">Tabela de Pinagem</string>
+    <string name="section_base_code">Código Base</string>
+    <string name="action_copy_code">Copiar Código</string>
+    <string name="msg_code_copied">Código copiado para a área de transferência.</string>
+    <string name="section_bench_checklist">Checklist de Teste em Bancada</string>
+
+    <string name="label_estimated_total">Total estimado (itens a comprar)</string>
+    <string name="label_already_owned">Já tenho</string>
+    <string name="action_build_cart_now">Montar Carrinho Agora</string>
+    <string name="action_stop_agent">PARAR</string>
+    <string name="msg_all_items_owned">Todos os itens já estão marcados como \"Já tenho\".</string>
+    <string name="msg_enable_accessibility_first">Ative o serviço de Acessibilidade do BancadaCart antes de montar o carrinho.</string>
+    <string name="msg_marketplace_not_installed">O aplicativo %1$s não está instalado neste dispositivo.</string>
+    <string name="msg_configure_api_key">Configure sua chave da API Gemini no ícone de engrenagem antes de continuar.</string>
+
+    <string name="dialog_api_key_title">Chave da API Gemini</string>
+    <string name="dialog_api_key_desc">Informe sua chave do Google AI Studio (salva localmente no dispositivo em SharedPreferences) para o planejador técnico, o agente de carrinho e a geração de vídeo.</string>
+    <string name="dialog_api_key_label">Chave Gemini API (AIza…)</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_close">Fechar</string>
+
+    <string name="history_title">Projetos Salvos Offline</string>
+    <string name="history_empty">Nenhum projeto salvo ainda. Gere seu primeiro plano técnico para consultar offline.</string>
+    <string name="action_delete_project">Excluir projeto</string>
+
+    <string name="video_title">Animar Foto da Bancada em Vídeo</string>
+    <string name="video_subtitle">Envie uma foto do seu circuito ou protótipo e gere uma animação via Gemini Interactions API (gemini-omni-1.2-flash).</string>
+    <string name="video_select_photo">Selecionar Foto</string>
+    <string name="video_prompt_label">Movimento / cena desejada</string>
+    <string name="video_prompt_placeholder">Ex.: Câmera deslizando suavemente sobre a placa ESP32 com LEDs piscando e ondas no osciloscópio...</string>
+    <string name="video_aspect_ratio">Proporção do vídeo</string>
+    <string name="video_ratio_landscape">16:9 Paisagem</string>
+    <string name="video_ratio_portrait">9:16 Retrato</string>
+    <string name="video_generate_action">Gerar Vídeo</string>
+    <string name="video_generating_status">Renderizando vídeo via Gemini…</string>
+</resources>
