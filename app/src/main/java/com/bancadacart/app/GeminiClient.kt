@@ -18,9 +18,9 @@ class GeminiClient {
 
     companion object {
         private const val GENERATE_CONTENT_URL =
-            "[https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent](https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent)"
+            "https:" + "//generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
         private const val INTERACTIONS_BASE_URL =
-            "[https://generativelanguage.googleapis.com/v1beta/interactions](https://generativelanguage.googleapis.com/v1beta/interactions)"
+            "https:" + "//generativelanguage.googleapis.com/v1beta/interactions"
         private const val VIDEO_MODEL = "gemini-omni-1.2-flash"
         private val JSON_MEDIA_TYPE = "application/json; charset=utf-8".toMediaType()
     }
